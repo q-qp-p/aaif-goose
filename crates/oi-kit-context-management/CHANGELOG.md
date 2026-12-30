@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-alpha.17](https://github.com/q-qp-p/aaif-goose/compare/oi-kit-v0.1.0-alpha.16...oi-kit-v0.1.0-alpha.17) - 2026-12-30
+
+### Fixed
+
+- *(compaction)* reject an empty standalone summary ([#14207](https://github.com/q-qp-p/aaif-goose/pull/14207))
+- *(compaction)* remove all tool responses for odd counts in filter_tool_responses ([#13920](https://github.com/q-qp-p/aaif-goose/pull/13920))
+
+### Other
+
+- *(oi-kit)* release v0.1.0-alpha.17 ([#13809](https://github.com/q-qp-p/aaif-goose/pull/13809))
+
 ## [0.1.0-alpha.14](https://github.com/aaif-goose/goose/compare/gdk-v0.1.0-alpha.13...gdk-v0.1.0-alpha.14) - 2026-11-16
 
 ### Fixed

@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0-alpha.17](https://github.com/q-qp-p/aaif-goose/compare/oi-kit-v0.1.0-alpha.16...oi-kit-v0.1.0-alpha.17) - 2026-12-30
+
+### Added
+
+- *(desktop)* test MCP extension connections before saving ([#14000](https://github.com/q-qp-p/aaif-goose/pull/14000))
+- *(providers)* one provider list backed by the models.dev catalog ([#14122](https://github.com/q-qp-p/aaif-goose/pull/14122))
+
+### Other
+
+- *(providers)* replace hardcoded model lists and defaults with discovery and models.dev suggestions ([#14184](https://github.com/q-qp-p/aaif-goose/pull/14184))
+- *(oi-kit)* release v0.1.0-alpha.17 ([#13809](https://github.com/q-qp-p/aaif-goose/pull/13809))
+
 ## [0.1.0-alpha.16](https://github.com/aaif-goose/goose/compare/oi-kit-v0.1.0-alpha.15...oi-kit-v0.1.0-alpha.16) - 2026-11-25
 
 ### Fixed
